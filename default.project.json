@@ -1,0 +1,33 @@
+{
+  "name": "autorun-obby-stage",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "RunnerConfig": {
+        "$path": "src/ReplicatedStorage/RunnerConfig.lua"
+      },
+      "ShopConfig": {
+        "$path": "src/ReplicatedStorage/ShopConfig.lua"
+      },
+      "Remotes": {
+        "$className": "Folder"
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "RunnerStage": {
+        "$path": "src/ServerScriptService/RunnerStage.server.lua"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "RunnerClient": {
+          "$path": "src/StarterPlayerScripts/RunnerClient.client.lua"
+        }
+      }
+    }
+  }
+}

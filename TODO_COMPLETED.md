@@ -1,0 +1,57 @@
+# TODO Completed
+
+## 2026-05-16
+
+- [x] Generated Roblox autorun obby game icon concepts from screenshot reference.
+- [x] Iterated icon so the 3 main lanes are clear, obstacles are cuter, and collectibles are on-lane floating items.
+- [x] Explained how to build a stage after a finish line.
+- [x] Designed the 3-lane final stair idea: slippery, sticky death, poison-looking safe stairs, and rainbow success platform.
+- [x] Helped diagnose autorun direction and explained world-direction movement.
+- [x] Created a Rojo project structure for Roblox scripts.
+- [x] Added initial generated 3-lane runner with random obstacles, lane coins, final stairs, and rainbow platform.
+- [x] Helped install and use Rojo.
+- [x] Helped install Luau tooling.
+- [x] Verified Rojo build/sourcemap and Luau parser for the first generated runner.
+- [x] Added project workflow docs: `AGENTS.md`, `TEST.md`, `TODO.md`, and `TODO_COMPLETED.md`.
+- [x] Added repeatable PowerShell methods for run, build, lint, and test.
+- [x] Replaced flat coin cylinders with floating star gems.
+- [x] Added autorun camera control that stays behind the runner while autorun is enabled.
+- [x] Removed custom lane touch buttons and switched lane changes to default keyboard/gamepad/thumbstick-style input.
+- [x] Added a second, harder stage with curved path segments.
+- [x] Added stage 2 collectible rewards worth 1.1x stage 1, with integer display rounded down.
+- [x] Added 5 plain lane-colored stairs between stage 1 and stage 2.
+- [x] Added an inter-stage checkpoint so deaths in stage 2 return to the stage 2 start area.
+- [x] Moved the rainbow platform to the final end of all stages and made it 5x larger.
+- [x] Kept special slippery/death/safe stair behavior only on the final long stairs.
+- [x] Added fall death handling so falling from the rainbow platform resets the next spawn to the initial stage 1 start.
+- [x] Verified the updated project with `.\scripts\lint.ps1`, `.\scripts\build.ps1`, and `.\scripts\test.ps1`.
+- [x] Fixed generated track continuity by rebuilding stages from sampled connected path tiles.
+- [x] Added side rails so the player stays within the 3 lanes during autorun.
+- [x] Increased autorun speed by 1.5x to `33`.
+- [x] Reworked stage 2 into continuous 90-degree curved path pieces.
+- [x] Enabled obstacles and collectibles to appear on curved path sections.
+- [x] Replaced star gems with randomized water bottle and energy bar collectibles.
+- [x] Structured collectible types through `RunnerConfig.CollectibleTypes` for future additions.
+- [x] Connected the initial start platform into the 3-lane runway with lane-colored connector tiles.
+- [x] Added server-side out-of-course death checks so leaving the runway restarts from the current checkpoint.
+- [x] Changed energy bar collectibles into biscuit-style rewards.
+- [x] Increased run speed again from `33` to `42`.
+- [x] Raised the initial character teleport above the runway and separated spawn pad placement from teleport placement.
+- [x] Made all collectible parts non-blocking so bottles do not stop the runner.
+- [x] Tilted biscuit rewards 45 degrees top-to-bottom and water bottles 45 degrees left-to-right for better camera readability.
+- [x] Extended the 5 between-stage stairs so stage 1 connects into the checkpoint platform without a gap.
+- [x] Tightened under-runway death detection so players cannot keep running below elevated runway sections.
+- [x] Added soft-currency shop config with balanced starter items: Super Speed, Super Jump, Safety Bubble, and Skip Stage.
+- [x] Added server-authoritative shop purchase handling, currency spending, and item feedback.
+- [x] Added shop UI with item prices, descriptions, buy buttons, and purchase status.
+- [x] Implemented shop effects for temporary speed, temporary jump, one-mistake shield, and checkpoint-based stage skip.
+- [x] Prevented collectibles from spawning before the first obstacle row of each stage to reduce AFK farming.
+- [x] Replaced biscuit rewards with banana collectibles.
+- [x] Added slow client-side spinning for water bottle and banana collectibles.
+- [x] Expanded generated course from 2 stages to 10 progressively harder stages.
+- [x] Generated checkpoints between each stage so respawns scale beyond stage 2.
+- [x] Removed checkpoint-to-next-stage gaps by overlapping the next stage runway into the checkpoint platform.
+- [x] Increased generated stage path lengths by 5x.
+- [x] Fixed collectible spinning to use each item's saved original pivot so visuals do not drift/fly off track.
+- [x] Fixed shop item text clipping by using separate wrapped labels and a taller panel.
+- [x] Added a small top-right total currency HUD using the shared rounded-down currency total.
